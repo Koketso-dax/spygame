@@ -8,4 +8,4 @@ this will install all dependencies
 
 - `npm build` then `npm start`
 
-Please note: due to a bug using useReducer() this only works if built not in dev.
+Please note: due to a bug using useReducer() this only works if the project is built not in dev. So please run it using the above instructions.
